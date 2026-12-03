@@ -8,7 +8,7 @@
 
 <sub>
   <a href="https://x.com/ankr08">X</a> •
-  <a href="https://www.linkedin.com/in/ankitkumaritsme/">LinkedIn</a> •
+  <a href="https://www.linkedin.com/in/">LinkedIn</a> •
   <a href="https://www.ankr.me">Portfolio</a> 
   <!-- • -->
   <!-- <a href="https://www.codechef.com/users/Ankr08">CodeChef</a> •
