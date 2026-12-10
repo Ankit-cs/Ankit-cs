@@ -23,7 +23,7 @@
 ### About Me
 
 - **[iTantra](https://itantrav1.vercel.app)** — Offline mesh-networked voice walkie-talkie for disaster response supporting 10 Indian languages.
-- **[LabelX](https://labelxv1.vercel.app)** — AI-powered data labeling and OCR frontend built with Next.js 16 and Tesseract.js.
+- **[LabelX](https://labelxv2.vercel.app)** — AI-powered data labeling and OCR frontend built with Next.js 16 and Tesseract.js.
 - **[Docudex](https://docudex.vercel.app/)** —100% Offline AI Hybrid Search Engine using BM25, SQLite FTS5, FAISS, Cross-Encoder Reranking, and Agentic Corrective RAG.
 - **[Query-Adaptive VLM Budgeting](https://github.com/Ankit-cs/Machine-Learning-Assignment)** — Machine learning research framework predicting optimal video frame budgets for Vision-Language Models to cut VideoQA inference overhead while preserving accuracy.
 - **[MyCFAnalytic](https://mycfanalytics.vercel.app)** — A comprehensive analytics dashboard for Codeforces profiles and competitive programming insights.
